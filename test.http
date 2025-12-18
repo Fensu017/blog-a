@@ -1,0 +1,21 @@
+GET http://localhost:3000/
+
+###
+
+POST http://localhost:3000/api/articles
+Content-Type: application/json
+
+{
+    "titre": "Mon premier article",
+    "contenu": "Ceci est le contenu de mon premier article.",
+    "auteur": "Nexus",
+    "categorie": "Technologies"
+}
+
+###
+
+GET http://localhost:3000/api/articles/
+
+###
+
+GET http://localhost:3000/api/articles/6942859d7b33b5cced4b091f
